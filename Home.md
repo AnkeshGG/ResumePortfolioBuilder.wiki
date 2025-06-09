@@ -4,39 +4,37 @@ Welcome to the official wiki for **ResumePortfolioBuilder** – a professional, 
 
 ## 📚 Table of Contents
 
-* [🔧 Installation Guide](#-installation-guide)
-* [🚀 Getting Started](#-getting-started)
-* [✨ Features Overview](#-features-overview)
-* [🎨 Customization Options](#-customization-options)
-* [🐞 Troubleshooting](#-troubleshooting)
-* [📦 Building from Source](#-building-from-source)
-* [🤝 Contributing](#-contributing)
-* [📧 Support & Contact](#-support--contact)
+* 🔧 [Installation Guide](#-installation-guide)
+* 🚀 [Getting Started](#-getting-started)
+* ✨ [Features Overview](#-features-overview)
+* 🎨 [Customization Options](#-customization-options)
+* 🐞 [Troubleshooting](#-troubleshooting)
+* 📦 [Building from Source](#-building-from-source)
+* 🤝 [Contributing](#-contributing)
+* 📧 [Support & Contact](#-support--contact)
 
 ## 🔧 Installation Guide
 
 ### System Requirements
 
 * Windows 10 or later (64-bit)
-* Java JDK 21 or higher
 * 4 GB RAM or more
 * 500 MB free disk space
 
-### Steps to Install
+### Installing ResumePortfolioBuilder
 
-1. Download the latest `.exe` installer from the Releases page.
-2. Run the installer and follow the prompts.
-3. Launch the app via Start Menu or Desktop Shortcut.
+1. Download the `.msi` installer from the [Releases](https://github.com/AnkeshGG/ResumePortfolioBuilder/releases) page.
+2. Double-click the installer and follow the on-screen steps.
+3. Once installed, launch the application from the Start Menu or desktop shortcut.
 
-💡 For detailed setup and usage instructions, refer to the included `README.txt`.
+>✅ The app includes Java 24 and all required libraries — no separate Java setup needed.
 
 ## 🚀 Getting Started
 
 1. Open the application.
-2. Click on **New Resume** to start building.
-3. Fill in your details via the form-driven interface.
-4. Choose a professional template.
-5. Preview and export your resume as a PDF.
+2. Fill in your details via the form-driven interface.
+3. Choose a professional template.
+4. Preview and export your resume as a PDF.
 
 ## ✨ Features Overview
 
@@ -52,8 +50,6 @@ Welcome to the official wiki for **ResumePortfolioBuilder** – a professional, 
   * Persistent theme preference
 * **Template Management**
   * Save and apply reusable resume layouts
-* **Auto-Save**
-  * Background saving to prevent data loss
 
 ## 🎨 Customization Options
 
@@ -112,8 +108,6 @@ We welcome contributions of all kinds—bug fixes, feature suggestions, or docum
 1. Fork the repository
 2. Create a feature branch
 3. Submit a pull request with a clear description
-
-See Contributing Guide for full instructions.
 
 ## 📧 Support & Contact
 
